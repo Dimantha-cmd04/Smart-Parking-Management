@@ -97,6 +97,12 @@ Swagger allows developers to:
 - Execute API requests.
 - Test application functionality interactively.
 
+### Swagger UI – API Endpoints
+
+The following screenshot shows the available REST API endpoints documented using Swagger UI.
+
+![Swagger API Endpoints](screenshots/swagger-api-endpoints.png)
+
 ## Installation and Setup
 
 ### Prerequisites
