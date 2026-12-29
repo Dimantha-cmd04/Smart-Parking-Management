@@ -49,7 +49,7 @@ public class VehicleController {
 
     @GetMapping("/{vehicleNumber}")
     public Optional<Vehicle> getVehicleByNumber(
-            @PathVariable String vehicleNumber) {
+            @PathVariable("vehicleNumber") String vehicleNumber) {
         return vehicleService.getVehicleByNumber(vehicleNumber);
     }
 
@@ -59,7 +59,8 @@ public class VehicleController {
     )
 
     @DeleteMapping("/{vehicleNumber}")
-    public void deleteVehicle(@PathVariable String vehicleNumber) {
+    public void deleteVehicle(
+            @PathVariable("vehicleNumber") String vehicleNumber) {
         vehicleService.deleteVehicle(vehicleNumber);
     }
 
@@ -70,7 +71,7 @@ public class VehicleController {
 
     @PutMapping("/{vehicleNumber}")
     public Optional<Vehicle> updateVehicle(
-            @PathVariable String vehicleNumber,
+            @PathVariable("vehicleNumber") String vehicleNumber,
             @RequestBody Vehicle updatedVehicle) {
 
         return vehicleService.updateVehicle(vehicleNumber, updatedVehicle);
